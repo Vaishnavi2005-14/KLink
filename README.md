@@ -261,3 +261,16 @@ For issues, questions, or suggestions:
 
 **Current Version:** 1.0.0  
 **Last Updated:** October 4, 2025
+---
+
+## 💡 Additional Resources for Beginners
+
+Here are some helpful resources for those who are new to open source and want to get started with KLink:
+
+- [📘 Flutter Installation Guide](https://docs.flutter.dev/get-started/install)
+- [⚙ Express.js Basics](https://expressjs.com/en/starter/installing.html)
+- [🐘 PostgreSQL Beginner Tutorial](https://www.postgresqltutorial.com/)
+- [🧠 Git & GitHub Crash Course](https://www.youtube.com/watch?v=HkdAHXoRtos)
+- [🌐 How to Contribute to Open Source](https://opensource.guide/how-to-contribute/)
+
+Happy Coding and Happy Hacktoberfest! 🎉
